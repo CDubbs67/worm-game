@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Worms | Survival Challenge</title>
+    <meta name="description" content="Navigate your neon worm through a dangerous field of bots. Survive the glowing darkness.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="ui-layer">
+            <div id="score-container">
+                <span class="label">SCORE</span>
+                <span id="score-value">0</span>
+            </div>
+            
+            <div id="overlay" class="overlay">
+                <div class="glass-card">
+                    <h1 id="overlay-title">NEON WORMS</h1>
+                    <p id="overlay-desc">Use WASD or Arrows to navigate. Avoid the red bots!</p>
+                    <button id="start-btn">START GAME</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
